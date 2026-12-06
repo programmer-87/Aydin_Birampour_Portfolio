@@ -466,7 +466,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 "خروجی فایل نصبی مستقل (Setup.exe)"
             ],
             images: [
-                "assets/img/clinic-demo.webp" // مسیر عکسی که ذخیره کردی
+                "assets/img/software/clinic-demo.webp" // مسیر عکسی که ذخیره کردی
             ],
             demoLink: "#" // چون فایل نصبی است، دموی وب ندارد (یا لینک ویدیو آپارات رو بذار)
         },
