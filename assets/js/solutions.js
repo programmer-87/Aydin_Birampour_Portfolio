@@ -450,6 +450,26 @@ document.addEventListener('DOMContentLoaded', function () {
             ],
             demoLink: "Demos/mahDokht/" // لینک مستقیم به پوشه دمو
         },
+        {
+            id: 24,
+            title: "سیستم مدیریت کلینیک (نرم‌افزار دسکتاپ)",
+            description: "نرم‌افزاری حرفه‌ای و سریع برای مدیریت نوبت‌دهی، ثبت اطلاعات بیماران و جستجوی آنی. ساخته شده با VB.NET و کاملاً قابل نصب.",
+            longDescription: "این پروژه یک نرم‌افزار دسکتاپ کامل است که برای کلینیک‌ها و سالن‌های زیبایی طراحی شده است. شامل فرم لاگین امن، ثبت نوبت با انتخاب تاریخ و ساعت، حذف نوبت و جستجوی زنده (Live Search) در بین بیماران است. این نرم‌افزار در قالب یک فایل نصبی (Setup) مستقل ارائه شده و داده‌ها را در فایل محلی ذخیره می‌کند.",
+            category: "desktop",
+            categoryLabel: "نرم‌افزار دسکتاپ",
+            icon: "fa-solid fa-hospital-user", 
+            tags: ["VB.NET", "Desktop App", "File System", "UI/UX"],
+            features: [
+                "فرم لاگین با قابلیت کار با دکمه Enter", 
+                "ثبت و حذف نوبت با تاریخ و ساعت دقیق", 
+                "جستجوی زنده (Live Search) در جدول", 
+                "خروجی فایل نصبی مستقل (Setup.exe)"
+            ],
+            images: [
+                "assets/img/clinic-demo.webp" // مسیر عکسی که ذخیره کردی
+            ],
+            demoLink: "#" // چون فایل نصبی است، دموی وب ندارد (یا لینک ویدیو آپارات رو بذار)
+        },
 
     ];
     
@@ -484,7 +504,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const categoryData = {
         'small': { filters: ['desktop', 'telegram', 'graphic'], label: 'مناسب برای مغازه‌ها', ids: [4, 7, 5, 8, 9, 10] },
         'chain': { filters: ['desktop', 'automation'], label: 'مناسب فروشگاه‌های زنجیره‌ای', ids: [1, 4, 11, 12, 13] },
-        'corporate': { filters: ['automation', 'web'], label: 'مناسب شرکت‌ها و کارخانه‌ها', ids: [1, 2, 3, 14, 15, 16] },
+        'corporate': { filters: ['automation', 'web', 'desktop'], label: 'مناسب شرکت‌ها و کارخانه‌ها', ids: [1, 2, 3, 14, 15, 16, 24] },
         'online': { filters: ['web', 'copywriting', 'graphic'], label: 'مناسب فروش آنلاین', ids: [6, 3, 5, 17, 18, 19] }
     };
 
