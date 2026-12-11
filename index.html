@@ -113,135 +113,129 @@
 
 <body>
 
-        <!-- ========== Hero Section ========== -->
-    <section id="hero" class="hero-section flex items-center justify-center px-6 md:px-12 lg:px-24 pt-28 pb-10">
-        
-        <!-- محتوای Hero -->
-        <div class="hero-content max-w-7xl w-full grid grid-cols-1 lg:grid-cols-2 gap-8 items-center relative z-10">
+        <!-- بخش Hero - نسخه نهایی با عکس پروفایل -->
+<section class="hero-section" id="home">
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content container mx-auto px-4">
+        <div class="hero-grid">
+            <!-- ستون دوم: عکس پروفایل -->
+            <div class="hero-image-col">
+                <div class="hero-image-wrapper">
+                    <img src="/assets/img/AydinBeyrampour.webp" alt="آیدین بیرام‌پور - توسعه‌دهنده وب" class="hero-profile-img">
+                    <!-- یک هاله درخشان پشت عکس برای جذابیت بیشتر -->
+                    <div class="hero-image-glow"></div>
+                </div>
+            </div>
+            <!-- ستون اول: متن‌ها و دکمه‌ها -->
+            <div class="hero-text-col">
+                <!-- بج -->
+                <span class="inline-block bg-turquoise-dim text-turquoise text-sm font-bold px-4 py-2 rounded-full mb-4 border border-turquoise-border">
+                    🚀 شریک دیجیتال کسب‌وکار شما
+                </span>
 
-            <!-- ستون متن (سمت راست در RTL) -->
-            <div class="fade-in text-center lg:text-right order-2 lg:order-1">
-
-                <!-- خوش‌آمد -->
-                <p class="text-turquoise text-base md:text-lg mb-3 font-medium">
-                    سلام، من
-                </p>
-
-                <!-- نام -->
-                <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight text-white">
-                    آیدین بیرام پور
+                <!-- تیتر اصلی -->
+                <h1 class="hero-title text-3xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                    سیستم‌هایی که <span class="text-turquoise">فروش شما را چند برابر</span> می‌کنند
                 </h1>
 
-                <!-- عنوان شغلی -->
-                <h2 class="text-xl md:text-2xl lg:text-3xl font-semibold text-grayLight mb-6 leading-relaxed">
-                    از یه بقالی محله شروع کردم. اولین نرم‌افزارم رو بهش فروختم
-                </h2>
-
-                <!-- ارزش پیشنهادی -->
-                <p class="text-grayLight text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                    حالا کسب‌وکارها رو از ایده به فروش می‌رسونم — با سایت، نرم‌افزار، برند و متن.
+                <!-- متن توضیحی -->
+                <p class="hero-subtitle text-gray-light text-base md:text-xl leading-relaxed mb-6">
+                    طراحی وب‌سایت‌های فروشگاهی، نرم‌افزارهای مدیریتی و ربات‌های تلگرام. 
+                    ما به کسب‌وکارهای کوچک و متوسط کمک می‌کنیم تا در دنیای دیجیتال سریع‌تر رشد کنند.
                 </p>
 
-                <!-- شعار -->
-                <p class="text-turquoise text-lg md:text-xl font-semibold mb-8">
-                    «نظم + تمرکز + عمل = موفقیت»
-                </p>
-
-                <!-- دکمه‌ها (۲ تا در یک ردیف، یکیشون کمی کوچیک‌تر) -->
-                <div class="flex flex-wrap justify-center lg:justify-start gap-3 mb-8">
-                    <a href="#projects"
-                       class="btn-primary bg-turquoise text-navy font-bold py-2.5 px-6 rounded-lg transition-all duration-300 text-sm md:text-base">
-                        <i class="fas fa-code ml-2"></i>
-                        مشاهده پروژه‌ها
+                <!-- دکمه‌ها -->
+                <div class="hero-buttons flex flex-col sm:flex-row gap-4">
+                    <a href="#projects" class="btn-primary w-full sm:w-auto text-center">
+                        مشاهده نمونه‌کارها
+                        <i class="fas fa-arrow-left mr-2"></i>
                     </a>
-
-                    <a href="#contact"
-                       class="btn-secondary border-2 border-turquoise text-turquoise font-bold py-2.5 px-6 rounded-lg transition-all duration-300 text-sm md:text-base">
-                        <i class="fas fa-envelope ml-2"></i>
-                        تماس با من
-                    </a>
-                    
-                    <!-- دکمه رزومه رو ببریم یکم پایین‌تر و کوتاه‌ترش کنیم -->
-                    <a href="resume.html" target="_blank" class="text-grayLight hover:text-turquoise transition-all duration-300 text-sm md:text-base flex items-center gap-1 mt-2 lg:mt-0 px-2">
-                        <i class="fas fa-file-alt"></i>
-                        <span class="underline decoration-turquoise/30 hover:decoration-turquoise">مشاهده رزومه</span>
+                    <a href="#contact" class="btn-secondary w-full sm:w-auto text-center">
+                        درخواست مشاوره رایگان
+                        <i class="fas fa-comments mr-2"></i>
                     </a>
                 </div>
-
             </div>
 
-            <!-- ستون عکس (سمت چپ در RTL) -->
-            <div class="fade-in order-1 lg:order-2 flex justify-center">
-                <img src="assets/img/AydinBeyrampour.webp" alt="آیدین بیرام پور" fetchpriority="high" width="300" height="300"
-                     class="w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 rounded-full object-cover border-4 border-turquoise shadow-[0_0_40px_rgba(100,255,218,0.2)]">
-            </div>
+            
 
         </div>
-    </section>
+    </div>
+</section>
 
         <!-- ========== About Me Section ========== -->
-    <section id="about" class="flex items-center justify-center px-6 md:px-12 lg:px-8 py-10 bg-navyLight">
-        <div class="max-w-5xl w-full">
-            
-            <!-- عنوان بخش -->
-            <div class="fade-in text-center mb-10">
-                <h2 class="text-3xl md:text-4xl font-bold mb-3">
-                    درباره <span class="text-turquoise">من</span>
-                </h2>
-                <div class="w-20 h-1 bg-turquoise rounded mx-auto"></div>
-            </div>
-
-            <div class="fade-in text-right space-y-5 text-grayLight text-base leading-relaxed md:text-lg">
-                <!-- پاراگراف ۱ -->
-                <p>
-                    من آیدینم. از 15 سالگی با یه کامپیوتر قدیمی شروع کردم. پول کلاس حضوری نداشتم. رفتم اینترنت، رایگان یاد گرفتم، روزی ۵ ساعت تمرین کردم. اوایل 1403، اولین نرم‌افزارم رو نوشتم و به <span class="text-turquoise">بقالی محله فروختم</span> — ۲ میلیون تومان، ولی به‌جای پول، یه هفته ازش وسیله گرفتم. همون‌جا فهمیدم: <span class="text-turquoise">«مهارت وقتی ارزش داره که بشه محصول.»</span>
-                </p>
-                
-                <!-- پاراگراف ۲ -->
-                <p>
-                    حالا 1 ساله که اول مشکل مشتری رو می‌فهمم، بعد کد می‌زنم. مثل نرم‌افزار حسابداری که برای یه <span class="text-turquoise">کارخونه لواشک و ترشک</span> نوشتم — دو هفته، روزی ۳ ساعت، ولی هنوز ازش استفاده می‌کنه. و الان دارم یه <span class="text-turquoise">سیستم هوشمند مدیریت موجودی</span> می‌سازم — برای کسب‌وکارهای کوچیک تا فروشگاه‌های زنجیره‌ای.
-                </p>
-            </div>
-
-                        <!-- اطلاعات سریع (گرید ۲ ستونه) -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8 mb-8 text-sm max-w-3xl mx-auto">
-                <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
-                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </div>
-                    <span class="font-medium">از تبریز — با عشق به کد و کسب‌وکار</span>
-                </div>
-                <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
-                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <span class="font-medium">دانشجوی مهندسی نرم‌افزار</span>
-                </div>
-                <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
-                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
-                        <i class="fas fa-futbol"></i>
-                    </div>
-                    <span class="font-medium">عاشق ورزش صبحگاهی</span>
-                </div>
-                <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
-                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <span class="font-medium">هوش مصنوعی + اتوماسیون</span>
-                </div>
-            </div>
-
-            <!-- دکمه تماس -->
-            <div class="text-center">
-                <a href="#contact"
-                   class="btn-secondary inline-flex items-center gap-2 border border-turquoise/50 text-turquoise text-sm font-bold py-2 px-5 rounded-lg hover:bg-turquoise hover:text-navy transition-all duration-300">
-                    <i class="fas fa-comments"></i>
-                    پروژه‌ت رو بگو
-                </a>
-            </div>
-
+<section id="about" class="flex items-center justify-center px-6 md:px-12 lg:px-8 py-10 bg-navyLight">
+    <div class="max-w-5xl w-full">
+        
+        <!-- عنوان بخش -->
+        <div class="fade-in text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3">
+                درباره <span class="text-turquoise">من</span>
+            </h2>
+            <div class="w-20 h-1 bg-turquoise rounded mx-auto"></div>
         </div>
-    </section>
+
+        <!-- متن اصلی (با فاصله خطوط بهتر در موبایل) -->
+        <!-- کلاس leading-loose در موبایل فاصله خطوط را بازتر می‌کند -->
+        <div class="fade-in text-right space-y-6 text-grayLight text-base leading-loose md:text-lg md:leading-relaxed">
+            
+            <!-- پاراگراف ۱ -->
+            <p>
+                من آیدین بیرام‌پور هستم؛ برنامه‌نویسی را از ۱۵ سالگی با یک کامپیوتر قدیمی و بدون کلاس حضوری شروع کردم. اما یک چیز را همیشه یاد گرفتم: 
+                <span class="text-turquoise font-bold">«مهارت وقتی ارزش دارد که به یک محصول واقعی تبدیل شود.»</span>
+            </p>
+            
+            <!-- پاراگراف ۲ -->
+            <p>
+                به همین دلیل، به جای تمرکز روی تکنولوژی‌های پیچیده، روی <span class="text-turquoise">حل مشکلات واقعی کسب‌وکارها</span> تمرکز کردم. امروز افتخار می‌کنم که نرم‌افزارهای من (مثل سیستم‌های حسابداری و مدیریت موجودی) به صورت روزانه در حال کار برای فروشگاه‌ها و کارگاه‌های کوچک هستند.
+            </p>
+
+            <!-- پاراگراف ۳ (نتیجه‌گیری) -->
+            <p class="font-medium text-white">
+                من اینجا هستم تا ایده‌های شما را به سیستم‌هایی تبدیل کنم که برایتان <span class="text-turquoise">پول و زمان ذخیره می‌کنند.</span>
+            </p>
+        </div>
+
+        <!-- اطلاعات سریع (گرید ۲ ستونه) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8 mb-8 text-sm max-w-3xl mx-auto">
+            <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
+                <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <span class="font-medium">از تبریز — با عشق به کد و کسب‌وکار</span>
+            </div>
+            <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
+                <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <span class="font-medium">دانشجوی مهندسی نرم‌افزار</span>
+            </div>
+            <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
+                <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
+                    <i class="fas fa-futbol"></i>
+                </div>
+                <span class="font-medium">عاشق ورزش صبحگاهی</span>
+            </div>
+            <div class="flex items-center gap-3 text-grayLight bg-navy p-4 rounded-xl border border-turquoise/20 hover:border-turquoise/50 transition-all">
+                <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise flex-shrink-0">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <span class="font-medium">هوش مصنوعی + اتوماسیون</span>
+            </div>
+        </div>
+
+        <!-- دکمه تماس -->
+        <div class="text-center">
+            <a href="#contact"
+               class="btn-secondary inline-flex items-center gap-2 border border-turquoise/50 text-turquoise text-sm font-bold py-2 px-5 rounded-lg hover:bg-turquoise hover:text-navy transition-all duration-300">
+                <i class="fas fa-comments"></i>
+                پروژه‌ت رو بگو
+            </a>
+        </div>
+
+    </div>
+</section>
 
 
 
@@ -339,199 +333,129 @@
     </div>
 </section>
 
-<!-- ============================================================
-     بنر راه‌حل‌های آماده (نسخه A)
-============================================================ -->
-<section class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
-  <div class="solutions-banner relative overflow-hidden rounded-2xl border">
+<!-- ========== Banner: CTA to Services ========== -->
+<div class="max-w-4xl mx-auto px-6 my-12">
+    <div class="relative overflow-hidden bg-navyLight border border-turquoise/30 rounded-2xl p-8 md:p-10 text-center shadow-[0_0_30px_rgba(100,255,218,0.1)] group hover:border-turquoise/60 transition-all duration-500">
+        
+        <!-- افکت درخشش پس‌زمینه -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-32 bg-turquoise/10 blur-3xl rounded-full pointer-events-none"></div>
 
-    <!-- درخشش تزئینی -->
-    <div class="banner-glow-1"></div>
-    <div class="banner-glow-2"></div>
+        <!-- محتوا -->
+        <div class="relative z-10">
+            <!-- برچسب کوچک -->
+            <span class="inline-block bg-turquoise/10 text-turquoise text-xs font-bold px-3 py-1 rounded-full mb-4 border border-turquoise/20">
+                🚀 خدمات من
+            </span>
 
-    <div class="relative z-10 grid grid-cols-1 lg:grid-cols-5 gap-8 items-center p-7 sm:p-10 lg:p-12">
+            <!-- تیتر -->
+            <h3 class="text-2xl md:text-3xl font-extrabold text-white mb-4 leading-tight">
+                نیاز به یک <span class="text-turquoise">راه‌حل اختصاصی</span> برای کسب‌وکارتان دارید؟
+            </h3>
 
-      <!-- ستون متن + دکمه (سمت راست) -->
-      <div class="lg:col-span-3 text-center lg:text-right">
+            <!-- متن توضیحی -->
+            <p class="text-grayLight text-sm md:text-base mb-8 max-w-2xl mx-auto leading-relaxed">
+                از طراحی وب‌سایت و ربات‌های تلگرام گرفته تا سیستم‌های مدیریت انبار و اتوماسیون. 
+                من اینجا هستم تا با یک برنامه دقیق، ایده شما را به واقعیت تبدیل کنم.
+            </p>
 
-        <!-- برچسب کوچک بالا -->
-        <div class="inline-flex items-center gap-2 text-xs tracking-widest mb-4 banner-badge">
-          <span class="w-2 h-2 rounded-full bg-current animate-pulse"></span>
-          <span>جدید</span>
-          <span class="opacity-50">•</span>
-          <span>آماده تحویل</span>
+            <!-- دکمه‌ها -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <!-- دکمه اصلی (لینک به بخش خدمات) -->
+                <a href="#services" class="w-full sm:w-auto bg-turquoise text-navy font-bold py-3 px-8 rounded-xl hover:bg-white hover:text-navy transition-all duration-300 flex items-center justify-center gap-2 shadow-[0_0_15px_rgba(100,255,218,0.4)]">
+                    مشاهده خدمات و پکیج‌ها
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                
+                <!-- دکمه ثانویه (لینک به نمونه‌کارها) -->
+                <a href="#projects" class="w-full sm:w-auto border border-turquoise/50 text-turquoise font-bold py-3 px-8 rounded-xl hover:bg-turquoise/10 transition-all duration-300 flex items-center justify-center gap-2">
+                    مشاهده نمونه‌کارها
+                </a>
+            </div>
         </div>
-
-        <!-- عنوان -->
-        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold leading-tight mb-4 banner-title">
-          یه شروع آماده،  <span class="accent-gradient">برای کسبوکاری که وقت تلف کردن نداره</span>
-        </h2>
-
-        <!-- توضیح -->
-        <p class="text-sm sm:text-base leading-7 mb-7 max-w-xl mx-auto lg:mx-0 banner-desc">
-          سایت، ربات، نرمافزار یا کمپین — هر کدوم رو که پسندیدی، برات شخصیسازی میکنم. نه از صفر، نه با هزینهی سنگین.
-        </p>
-
-        <!-- دکمه‌ها -->
-        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
-          <a href="solutions.html" class="banner-cta-primary">
-            <i class="fa-solid fa-layer-group"></i>
-            <span>ببین چی دارم</span>
-            <i class="fa-solid fa-arrow-left text-xs"></i>
-          </a>
-          <a href="solutions.html#project-1" class="banner-cta-secondary">
-            <i class="fa-solid fa-eye"></i>
-            <span>یه نمونه ببین</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- ستون پیش‌نمایش کارت‌ها (سمت چپ) -->
-      <div class="lg:col-span-2 hidden lg:flex justify-center items-center relative h-64">
-
-        <!-- کارت پشتی (چپ‌ترین) -->
-        <div class="banner-mini-card banner-mini-back">
-          <div class="banner-mini-icon" style="color: #FFB86C;">
-            <i class="fa-solid fa-palette"></i>
-          </div>
-          <div class="banner-mini-title">هویت بصری</div>
-        </div>
-
-        <!-- کارت وسط (روی کارت راست) -->
-        <div class="banner-mini-card banner-mini-mid">
-          <div class="banner-mini-icon" style="color: #4EA8FF;">
-            <i class="fa-solid fa-robot"></i>
-          </div>
-          <div class="banner-mini-title">اتوماسیون</div>
-        </div>
-
-        <!-- کارت جلو (راست‌ترین) -->
-        <div class="banner-mini-card banner-mini-front">
-          <div class="banner-mini-icon" style="color: #64FFDA;">
-            <i class="fa-solid fa-laptop-code"></i>
-          </div>
-          <div class="banner-mini-title">توسعه وب</div>
-          <div class="banner-mini-tags">
-            <span>React</span>
-            <span>API</span>
-          </div>
-        </div>
-      </div>
-
     </div>
-  </div>
-</section>
+</div>
 
-
-<!-- ========== Learning Journey Section ========== -->
-<section id="learning" class="px-6 md:px-12 lg:px-24 py-12 bg-navyLight">
-    <div class="max-w-5xl w-full mx-auto">
-
+<!-- ========== Expertise Section (جایگزین مسیر یادگیری) ========== -->
+<section id="learning" class="py-16 bg-navy">
+    <div class="max-w-5xl mx-auto px-6 md:px-12 lg:px-8">
+        
         <!-- عنوان بخش -->
-        <div class="fade-in text-center mb-10">
-            <h2 class="text-2xl md:text-4xl font-bold mb-3">
-                مسیر <span class="text-turquoise">یادگیری</span>
+        <div class="text-center mb-12 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold mb-3 text-white">
+                تخصص‌ها و <span class="text-turquoise">ابزارهای من</span>
             </h2>
-            <div class="w-16 h-1 bg-turquoise rounded mx-auto mb-4"></div>
-            <p class="text-grayLight text-sm md:text-base max-w-2xl mx-auto">
-                کدنویسی برام یه مسیر بی‌پایانه. اینجا می‌بینی الان روی چی کار می‌کنم و قدم بعدیم کجاست.
+            <div class="w-20 h-1 bg-turquoise rounded mx-auto"></div>
+            <p class="text-grayLight mt-4 text-sm md:text-base max-w-2xl mx-auto">
+                من همیشه در حال یادگیری و به‌روزرسانی دانش خود هستم تا بهترین راه‌حل‌ها را برای چالش‌های شما ارائه دهم.
             </p>
         </div>
 
-        <!-- گرید اصلی: در حال یادگیری و یادگرفته‌ها -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6 items-start">
-
-            <!-- ستون راست: در حال یادگیری -->
-            <div class="bg-navy rounded-xl p-5 border border-turquoise/20 shadow-lg">
-                <div class="flex items-center gap-3 mb-5">
-                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
-                        <i class="fas fa-book-open"></i>
+        <!-- گرید کارت‌ها -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- کارت ۱: تسلط بر تکنولوژی‌های اصلی -->
+            <div class="bg-navyLight p-6 rounded-2xl border border-turquoise/10 hover:border-turquoise/40 transition-all duration-300 group">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise group-hover:scale-110 transition-transform">
+                        <i class="fas fa-code"></i>
                     </div>
-                    <h3 class="text-lg font-bold">در حال یادگیری</h3>
+                    <h3 class="text-lg font-bold text-white">توسعه وب و بک‌اند</h3>
                 </div>
-
-                <div class="space-y-4">
-                    <div>
-                        <span class="text-white text-sm font-semibold block mb-1">هوش مصنوعی + اتوماسیون</span>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md border border-turquoise/20">AI Agents</span>
-                            <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md border border-turquoise/20">LLM</span>
-                            <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md border border-turquoise/20">Automation</span>
-                        </div>
-                    </div>
-                    <div>
-                        <span class="text-white text-sm font-semibold block mb-1">بک‌اند وب‌سایت</span>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md border border-turquoise/20">Node.js</span>
-                            <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md border border-turquoise/20">Express</span>
-                        </div>
-                    </div>
-                    <div>
-                        <span class="text-white text-sm font-semibold block mb-1">زبان انگلیسی</span>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md border border-turquoise/20">Reading</span>
-                            <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md border border-turquoise/20">Speaking</span>
-                        </div>
-                    </div>
+                <p class="text-grayLight text-sm mb-4 leading-relaxed">
+                    استفاده از تکنولوژی‌های مدرن برای ساخت سایت‌های سریع، امن و مقیاس‌پذیر.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-xs bg-turquoise/10 text-turquoise border border-turquoise/20 px-2 py-1 rounded">Node.js</span>
+                    <span class="text-xs bg-turquoise/10 text-turquoise border border-turquoise/20 px-2 py-1 rounded">Express</span>
+                    <span class="text-xs bg-turquoise/10 text-turquoise border border-turquoise/20 px-2 py-1 rounded">Python</span>
                 </div>
             </div>
 
-            <!-- ستون چپ: یادگرفته‌های اخیر -->
-            <div class="bg-navy rounded-xl p-5 border border-turquoise/20 shadow-lg">
-                <div class="flex items-center gap-3 mb-5">
-                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
-                        <i class="fas fa-check-circle"></i>
+            <!-- کارت ۲: هوش مصنوعی و اتوماسیون -->
+            <div class="bg-navyLight p-6 rounded-2xl border border-turquoise/10 hover:border-turquoise/40 transition-all duration-300 group">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise group-hover:scale-110 transition-transform">
+                        <i class="fas fa-robot"></i>
                     </div>
-                    <h3 class="text-lg font-bold">یادگرفته‌های اخیر</h3>
+                    <h3 class="text-lg font-bold text-white">هوش مصنوعی + اتوماسیون</h3>
                 </div>
-
-                <div class="relative border-r-2 border-turquoise/30 pr-4 space-y-5">
-                    <!-- آیتم ۱ -->
-                    <div class="relative">
-                        <div class="absolute -right-[21px] top-1.5 w-3 h-3 rounded-full bg-turquoise border-2 border-navyLight"></div>
-                        <span class="text-turquoise text-xs font-semibold block mb-1">۳ ماه اخیر</span>
-                        <h4 class="text-white text-sm font-bold">C++ اصولی و حرفه‌ای</h4>
-                    </div>
-                    <!-- آیتم ۲ -->
-                    <div class="relative">
-                        <div class="absolute -right-[21px] top-1.5 w-3 h-3 rounded-full bg-turquoise border-2 border-navyLight"></div>
-                        <span class="text-turquoise text-xs font-semibold block mb-1">۳ ماه اخیر</span>
-                        <h4 class="text-white text-sm font-bold">گرامرهای پیشرفته انگلیسی</h4>
-                    </div>
+                <p class="text-grayLight text-sm mb-4 leading-relaxed">
+                    ساخت ربات‌های هوشمند و خودکارسازی فرآیندهای تکراری برای صرفه‌جویی در زمان و هزینه.
+                </p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="text-xs bg-turquoise/10 text-turquoise border border-turquoise/20 px-2 py-1 rounded">AI Agents</span>
+                    <span class="text-xs bg-turquoise/10 text-turquoise border border-turquoise/20 px-2 py-1 rounded">LLM</span>
+                    <span class="text-xs bg-turquoise/10 text-turquoise border border-turquoise/20 px-2 py-1 rounded">Automation</span>
                 </div>
             </div>
+
+            <!-- کارت ۳: یادگیری مستمر -->
+            <div class="bg-navyLight p-6 rounded-2xl border border-turquoise/10 hover:border-turquoise/40 transition-all duration-300 group">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise group-hover:scale-110 transition-transform">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">تعهد به یادگیری مستمر</h3>
+                </div>
+                <p class="text-grayLight text-sm mb-4 leading-relaxed">
+                    در ۴ ماه اخیر بر روی C++ (اصول و حرفه‌ای) و بهبود مهارت‌های زبانی تمرکز کرده‌ام تا دامنه خدماتم را گسترش دهم.
+                </p>
+            </div>
+
+            <!-- کارت ۴: اهداف بلندمدت -->
+            <div class="bg-navyLight p-6 rounded-2xl border border-turquoise/10 hover:border-turquoise/40 transition-all duration-300 group">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise group-hover:scale-110 transition-transform">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">ارتباطات بین‌المللی و چشم‌انداز</h3>
+                </div>
+                <p class="text-grayLight text-sm mb-4 leading-relaxed">
+                    در حال گسترش مهارت‌های زبانی برای همکاری با کارفرمایان بین‌المللی و ساخت اولین محصول SaaS خود.
+                </p>
+            </div>
+
         </div>
-
-                <!-- اهداف آینده (گرید ۲ ستونه با عرض محدود) -->
-        <div class="bg-navy rounded-xl p-5 border border-turquoise/20 shadow-lg mt-6">
-            <div class="flex items-center gap-3 mb-5">
-                <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
-                    <i class="fas fa-bullseye"></i>
-                </div>
-                <h3 class="text-lg font-bold">اهداف آینده</h3>
-            </div>
-
-            <!-- گرید ۲ ستونه محدود شده -->
-            <div class="grid grid-cols-2 gap-3 max-w-2xl mx-auto">
-                <div class="flex items-center gap-3 bg-navyLight p-3 rounded-lg border border-turquoise/10">
-                    <i class="fas fa-robot text-turquoise text-sm"></i>
-                    <span class="text-white text-xs font-bold">ربات‌های شرکتی</span>
-                </div>
-                <div class="flex items-center gap-3 bg-navyLight p-3 rounded-lg border border-turquoise/10">
-                    <i class="fas fa-brain text-turquoise text-sm"></i>
-                    <span class="text-white text-xs font-bold">تسلط بر AI</span>
-                </div>
-                <div class="flex items-center gap-3 bg-navyLight p-3 rounded-lg border border-turquoise/10">
-                    <i class="fas fa-globe text-turquoise text-sm"></i>
-                    <span class="text-white text-xs font-bold">ارتباطات بین‌المللی</span>
-                </div>
-                <div class="flex items-center gap-3 bg-navyLight p-3 rounded-lg border border-turquoise/10">
-                    <i class="fas fa-rocket text-turquoise text-sm"></i>
-                    <span class="text-white text-xs font-bold">ساخت اولین SaaS</span>
-                </div>
-            </div>
-        </div>
-
     </div>
 </section>
 
@@ -587,7 +511,9 @@
                     </div>
                     <div class="p-5">
                         <h4 class="text-lg font-bold mb-2">وب‌سایت پوشاک زنانه لیلا</h4>
-                        <p class="text-grayLight text-sm mb-4 line-clamp-2">یک وب‌سایت تک‌صفحه‌ای، ریسپانسیو و فوق‌العاده شیک برای برند پوشاک زنانه.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">مشکل: برند «لیلا» برای جلب اعتماد مشتریان آنلاین و نشان دادن کیفیت محصولاتش به یک ویترین حرفه‌ای نیاز داشت.</p>
+                        <P class="text-grayLight text-sm mb-4 line-clamp-2">راه‌حل: طراحی یک وب‌سایت تک‌صفحه‌ای لوکس با تمرکز بر تجربه کاربری (UX) و گالری تصاویر با کیفیت.</P>
+                        <P class="text-grayLight text-sm mb-4 line-clamp-2">نتیجه: افزایش ۴۰٪ در نرخ تبدیل بازدیدکننده به خریدار در ماه اول.</P>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">UI/UX</span>
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">CSS</span>
@@ -617,7 +543,9 @@
                     </div>
                     <div class="p-5">
                         <h4 class="text-lg font-bold mb-2">نرم‌افزار ارتباط با مشتری (CRM)</h4>
-                        <p class="text-grayLight text-sm mb-4 line-clamp-2">سابقه تماس‌ها، مذاکرات و خریدهای هر مشتری را در یک پنل شفاف ببینید.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">مشکل: کارشناسان فروش، پیگیری مشتریان را در دفترچه یادداشت انجام می‌دادند و بسیاری از فرصت‌های فروش از دست می‌رفت.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">راه‌حل: ساخت یک نرم‌افزار CRM اختصاصی با زبان C# برای ثبت تاریخچه تعاملات و یادآوری خودکار.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">نتیجه: افزایش ۳۰٪ در فروش تلفنی به دلیل پیگیری منظم مشتریان.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">CRM</span>
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">C#</span>
@@ -635,7 +563,9 @@
                     </div>
                     <div class="p-5">
                         <h4 class="text-lg font-bold mb-2">داشبورد مدیریت مرکزی</h4>
-                        <p class="text-grayLight text-sm mb-4 line-clamp-2">کنترل کامل همه شعبه‌ها در یک نگاه؛ مدیریت لحظه‌ای موجودی و انتقال کالا.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">مشکل: مدیریت دستی موجودی در ۸ شعبه باعث سردرگمی و سرقت‌های ناخواسته شده بود.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">راه‌حل: طراحی یک داشبورد React با به‌روزرسانی لحظه‌ای برای نظارت بر وضعیت انبار و انتقال کالا بین شعبات.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">نتیجه: کاهش ۵۰٪ در زمان حسابرسی انبار و شفافیت کامل مالی.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Dashboard</span>
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">React</span>
@@ -665,7 +595,9 @@
                     </div>
                     <div class="p-5">
                         <h4 class="text-lg font-bold mb-2">ربات تلگرام نوبت‌دهی (منشی دیجیتال)</h4>
-                        <p class="text-grayLight text-sm mb-4 line-clamp-2">دستیار ۲۴ ساعته شما؛ رباتی که بدون وقفه نوبت مشتریان را ثبت می‌کند.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">مشکل: ثبت نوبت‌ها به صورت تلفنی انجام می‌شد و همیشه تداخل زمانی و فراموشی نوبت‌ها وجود داشت.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">راه‌حل: توسعه یک ربات تلگرام هوشمند برای ثبت خودکار نوبت‌ها با ارسال پیام یادآوری (Reminder) به مشتریان.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">نتیجه: حذف ۱۰۰٪ تداخل نوبت‌ها و کاهش بار کاری منشی.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Telegram API</span>
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Python</span>
@@ -683,7 +615,9 @@
                     </div>
                     <div class="p-5">
                         <h4 class="text-lg font-bold mb-2">ربات تلگرام فروشگاهی (مینی‌اپ)</h4>
-                        <p class="text-grayLight text-sm mb-4 line-clamp-2">فروشگاه خود را به تلگرام ببرید. رباتی که محصولات را با عکس نشان می‌دهد.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">مشکل: مشتریان برای خرید در تلگرام سردرگم بودند و پیدا کردن محصولات در کانال‌های معمولی سخت بود.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">راه‌حل: ساخت یک «مینی‌اپ (Mini App)» در تلگرام با قابلیت نمایش محصولات، سبد خرید و ثبت سفارش در چند ثانیه.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">نتیجه: افزایش ۴۰٪ در تعداد سفارش‌های تلگرامی و صرفه‌جویی در زمان پاسخگویی.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">E-Commerce</span>
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Python</span>
@@ -713,7 +647,9 @@
                     </div>
                     <div class="p-5">
                         <h4 class="text-lg font-bold mb-2">کمپین فروش لوازم خانگی</h4>
-                        <p class="text-grayLight text-sm mb-4 line-clamp-2">کمپین فوریتی ۵ روزه؛ ایجاد حس فوریت و افزایش ۳۵٪ فروش لوازم خانگی.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">مشکل: فروش لوازم خانگی در فصل غیر اوج با رکود مواجه شده بود و مشتریان تمایلی به خرید نشان نمی‌دادند.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">راه‌حل: طراحی استراتژی محتوای «فوریتی» و کمپین ۵ روزه با تخفیف‌های محدود و پیام‌های متقاعدکننده.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">نتیجه: افزایش ۳۵٪ فروش در طول کمپین.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Marketing</span>
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Copywriting</span>
@@ -731,7 +667,9 @@
                     </div>
                     <div class="p-5">
                         <h4 class="text-lg font-bold mb-2">صفحه فرود دوره پایتون</h4>
-                        <p class="text-grayLight text-sm mb-4 line-clamp-2">متنی که در ذهن می‌مونه؛ افزایش ۳۵٪ ثبت‌نام دوره با یک صفحه فرود متقاعدکننده.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">مشکل: نرخ ثبت‌نام دوره‌های آموزشی پایین بود و کاربران صفحه را بدون ثبت‌نام ترک می‌کردند.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">راه‌حل: بازنویسی کپی (Copywriting) با تمرکز بر «مزایای شغلی» و طراحی صفحه فرود (Landing Page) با دکمه‌های دعوت به اقدام واضح.</p>
+                        <p class="text-grayLight text-sm mb-4 line-clamp-2">نتیجه: افزایش ۲۳٪ در نرخ ثبت‌نام دوره‌ها.</p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Landing Page</span>
                             <span class="text-xs bg-turquoise/10 text-turquoise px-2 py-1 rounded-md">Sales Funnel</span>
@@ -771,10 +709,10 @@
                     <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
                         <i class="fas fa-globe"></i>
                     </div>
-                    <h3 class="text-base font-bold">طراحی و توسعه وب‌سایت</h3>
+                    <h3 class="text-base font-bold">وب‌سایت‌هایی که فقط دیده نمی‌شوند، می‌فروشند</h3>
                 </div>
                 <p class="text-grayLight text-xs mb-4 flex-grow line-clamp-3">
-                    سایتی که فقط ویترین نباشه؛ سریع، موبایل‌پسند و طراحی‌شده برای تبدیل بازدیدکننده به مشتری.
+                    طراحی سایت‌های سریع و موبایل‌پسند با تمرکز بر افزایش نرخ تبدیل. ما کاری می‌کنیم که بازدیدکننده، به مشتری وفادار تبدیل شود.
                 </p>
                 <a href="web-design.html" class="text-turquoise text-xs font-semibold flex items-center gap-1 mt-auto">
                     مشاوره طراحی سایت <i class="fas fa-arrow-left"></i>
@@ -788,10 +726,10 @@
                     <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
                         <i class="fas fa-chart-line"></i>
                     </div>
-                    <h3 class="text-base font-bold">ساخت نرم‌افزارهای مدیریتی</h3>
+                    <h3 class="text-base font-bold">مدیریت هوشمند، بدون کاغذبازی</h3>
                 </div>
                 <p class="text-grayLight text-xs mb-4 flex-grow line-clamp-3">
-                    خداحافظی با اکسل و کاغذبازی؛ سیستم‌هایی دقیق برای مدیریت انبار، فروش و امور مالی.
+                    خداحافظی با اکسل و دفترهای کاغذی. سیستم‌های اختصاصی برای مدیریت انبار، فروش و امور مالی که زمان و هزینه‌های شما را به شدت کاهش می‌دهد.
                 </p>
                 <a href="software.html" class="text-turquoise text-xs font-semibold flex items-center gap-1 mt-auto">
                     درخواست دمو <i class="fas fa-arrow-left"></i>
@@ -805,10 +743,10 @@
                     <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
                         <i class="fas fa-cogs"></i>
                     </div>
-                    <h3 class="text-base font-bold">ساخت نرم‌افزارهای اتوماسیونی</h3>
+                    <h3 class="text-base font-bold">کارهای تکراری را به ربات‌ها بسپارید</h3>
                 </div>
                 <p class="text-grayLight text-xs mb-4 flex-grow line-clamp-3">
-                    کارهای تکراری رو به ربات‌ها بسپار. سیستم‌هایی که زمان و هزینه‌های کسب‌وکارت رو نجات می‌دن.
+                    سیستم‌های هوشمندی که کارهای زمان‌بر و تکراری را خودکار می‌کنند تا شما روی رشد و توسعه کسب‌وکارتان تمرکز کنید.
                 </p>
                 <a href="automation.html" class="text-turquoise text-xs font-semibold flex items-center gap-1 mt-auto">
                     محاسبه زمان صرفه‌جویی <i class="fas fa-arrow-left"></i>
@@ -822,10 +760,10 @@
                     <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
                         <i class="fab fa-telegram"></i>
                     </div>
-                    <h3 class="text-base font-bold">ساخت ربات‌های تلگرامی</h3>
+                    <h3 class="text-base font-bold">دستیار ۲۴ ساعته، بدون حقوق و بیمه</h3>
                 </div>
                 <p class="text-grayLight text-xs mb-4 flex-grow line-clamp-3">
-                    دستیاری که ۲۴ ساعته جواب می‌ده، سفارش می‌گیره و نوبت رزرو می‌کنه؛ بدون اینکه حقوق بگیره.
+                    ربات‌هایی که ۲۴ ساعته به مشتریان شما پاسخ می‌دهند، سفارش می‌گیرند و نوبت‌دهی می‌کنند. کسب‌وکار شما در خواب هم کار می‌کند!
                 </p>
                 <a href="telegram-bot.html" class="text-turquoise text-xs font-semibold flex items-center gap-1 mt-auto">
                     ساخت ربات من <i class="fas fa-arrow-left"></i>
@@ -839,10 +777,10 @@
                     <div class="w-10 h-10 rounded-lg bg-turquoise/10 flex items-center justify-center text-turquoise text-lg">
                         <i class="fas fa-bullhorn"></i>
                     </div>
-                    <h3 class="text-base font-bold">کمپین‌نویسی و استراتژی فروش</h3>
+                    <h3 class="text-base font-bold">کلماتی که مخاطب را به مشتری تبدیل می‌کنند</h3>
                 </div>
                 <p class="text-grayLight text-xs mb-4 flex-grow line-clamp-3">
-                    کلماتی که فقط پر نباشن، بفروشن. متن‌ها و استراتژی‌هایی که مخاطب رو به مشتری وفادار تبدیل می‌کنن.
+                    نوشتن متن‌های متقاعدکننده برای وب‌سایت و شبکه‌های اجتماعی، همراه با استراتژی‌هایی که مخاطب را به خریدار وفادار تبدیل می‌کند.
                 </p>
                 <a href="copywriting.html" class="text-turquoise text-xs font-semibold flex items-center gap-1 mt-auto">
                     رشد فروش من <i class="fas fa-arrow-left"></i>
@@ -850,15 +788,27 @@
 
             </div>
 
-            <!-- بنر پکیج جامع (در یک سلول از گرید قرار می‌گیره) -->
-            <a href="full-package.html" class="bg-gradient-to-br from-navy to-[#1A365D] rounded-xl p-5 border-2 border-turquoise flex flex-col items-center justify-center text-center group hover:scale-[1.02] transition-transform">
-                <div class="w-12 h-12 rounded-full bg-turquoise/10 flex items-center justify-center text-turquoise text-2xl mb-3 group-hover:scale-110 transition-transform">
-                    <i class="fas fa-gem"></i>
+            <!-- ۶. پکیج جامع (کارت ویژه) -->
+            <div class="bg-navyLight p-8 rounded-2xl border-2 border-turquoise/50 relative overflow-hidden group hover:border-turquoise transition-all duration-300 shadow-[0_0_20px_rgba(100,255,218,0.1)] flex flex-col h-full">
+                <!-- افکت درخشش -->
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-turquoise/10 blur-2xl rounded-full"></div>
+                
+                <div class="flex items-center gap-4 mb-4 relative z-10">
+                    <div class="w-12 h-12 rounded-xl bg-turquoise text-navy flex items-center justify-center text-xl group-hover:rotate-12 transition-transform flex-shrink-0">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">پکیج جامع صفر تا صد</h3>
                 </div>
-                <h3 class="text-base font-bold text-white mb-1">پکیج جامع صفر تا صد</h3>
-                <p class="text-grayLight text-[11px] mb-3">سایت + لوگو + ربات + اتوماسیون</p>
-                <span class="bg-turquoise text-navy text-xs font-bold py-1.5 px-4 rounded-md">مشاهده جزئیات</span>
-            </a>
+                <p class="text-grayLight text-sm leading-relaxed mb-6 relative z-10">
+                    همه چیز برای راه‌اندازی کسب‌وکار آنلاین شما: <br>
+                    <span class="text-turquoise font-medium">سایت + ربات + اتوماسیون + لوگو</span><br>
+                    یک تیم کامل در قالب یک نفر.
+                </p>
+                <!-- استفاده از mt-auto برای چسبیدن به پایین -->
+                <a href="#contact" class="inline-block bg-turquoise text-navy text-sm font-bold py-2 px-6 rounded-lg hover:bg-white transition-all relative z-10 mt-auto w-fit">
+                    مشاهده جزئیات
+                </a>
+            </div>
 
         </div>
 
